@@ -5,21 +5,15 @@
 
 **GitHub Repository:** https://github.com/shariya25bsa10128-byte/fashion-store
 
-## About the Project
+## About This Project
 
-FashionStore is a full-stack e-commerce web application designed to provide a smooth and convenient online shopping experience.
-
-Users can explore products, browse categories, and manage their shopping experience through an interactive interface.
-
-The application includes authentication, cart management, wishlist functionality, and order-related features.
-
-It also provides account management and administrative functionality.
-
-The frontend is built with React, while the backend uses Node.js, Express, and TypeScript.
-
-The project integrates a database to manage application data.
-
-My focus was to build a functional application while maintaining a clean and user-friendly interface.
+FashionStore is a full-stack e-commerce web application designed to provide a convenient online shopping experience.
+Users can browse products, explore categories, manage their carts, and maintain wishlists.
+I independently developed the frontend, backend APIs, database integration, and interactive application features.
+The application includes authentication, account management, product reviews, orders, and administrative functionality.
+One of my biggest challenges was implementing the wishlist functionality and resolving integration issues between the frontend and backend.
+I worked through debugging and testing to make the different parts of the application work together.
+In the future, I would improve loading, empty, and error states, strengthen validation, and further optimize mobile responsiveness.
 
 ## Features
 
@@ -35,7 +29,7 @@ My focus was to build a functional application while maintaining a clean and use
 - Admin dashboard and management features
 - Responsive user interface
 
-## Tech Stack
+## Technology Stack
 
 **Frontend**
 - React
@@ -49,16 +43,14 @@ My focus was to build a functional application while maintaining a clean and use
 - TypeScript
 
 **Database**
-- Prisma ORM
 - PostgreSQL
+- Prisma ORM
 
 ## My Contribution
 
-I independently developed FashionStore, working across both frontend and backend development.
+I independently worked on the complete application, including:
 
-My contributions included:
-
-- Building the user interface and frontend components.
+- Designing and developing frontend screens and components.
 - Developing backend API routes.
 - Implementing authentication and application functionality.
 - Integrating frontend components with backend APIs.
@@ -72,7 +64,7 @@ One of my biggest challenges was debugging issues that appeared while integratin
 
 The wishlist implementation was particularly challenging because it required coordinating frontend state, authentication, and backend API functionality.
 
-I worked through these issues by testing different scenarios, identifying the causes of errors, and improving the implementation.
+I approached these issues by testing different scenarios, identifying the causes of errors, and improving the implementation.
 
 This experience helped me understand full-stack development and debugging much better.
 
@@ -89,8 +81,7 @@ This experience helped me understand full-stack development and debugging much b
 
 ### Prerequisites
 
-- Node.js
-- npm
+- Node.js and npm
 - PostgreSQL database
 
 ### 1. Clone the repository
@@ -106,22 +97,18 @@ cd fashion-store
 npm install
 ```
 
-### 3. Start the frontend
-
-```bash
-npm run dev
-```
-
-### 4. Configure the backend
+### 3. Configure the backend
 
 ```bash
 cd backend
 npm install
 ```
 
-Create your backend `.env` file using the provided `.env.example` and configure the required database and environment variables.
+Create a `.env` file using `.env.example` and configure the required database connection and environment variables.
 
-### 5. Start the backend
+Make sure your PostgreSQL database is configured and accessible before starting the backend. Apply any required Prisma database setup or migrations according to the project's configuration.
+
+### 4. Start the backend
 
 ```bash
 npm start
@@ -129,12 +116,27 @@ npm start
 
 The backend runs on port `5000` by default.
 
+### 5. Start the frontend
+
+Open another terminal in the project root:
+
+```bash
+npm run dev
+```
+
+The Vite development server will provide the local frontend address in the terminal.
+
 ## AI Tools Disclosure
 
-I used **ChatGPT** for development guidance, troubleshooting, and understanding errors during the development process.
+**Tool used: ChatGPT**
 
-The project implementation, coding, integration, and debugging were carried out by me.
+I used ChatGPT for:
+- Development guidance and understanding implementation approaches.
+- Troubleshooting errors during development.
+- Understanding and resolving technical issues.
+
+The application implementation, coding, integration, and debugging were carried out by me.
 
 ---
 
-**Developed with dedication by Shariya Asad.**
+**Developed by Shariya Asad**
